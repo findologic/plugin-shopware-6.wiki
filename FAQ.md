@@ -1,6 +1,7 @@
 # Frequently Asked Questions
 
 ## Table Of Contents
+Click on one of the items to scroll to the described section.
 
 1. [Do usergroups in Shopware 6 work similar to Shopware 5?](#do-usergroups-in-shopware-6-work-similar-to-shopware-5)
 
