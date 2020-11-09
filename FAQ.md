@@ -2,7 +2,7 @@
 
 ## Table Of Contents
 
-* [Do usergroups in Shopware 6 work similar to Shopware 5?](#do-usergroups-in-shopware-6-work-similar-to-shopware-5)
+1. [Do usergroups in Shopware 6 work similar to Shopware 5?](#do-usergroups-in-shopware-6-work-similar-to-shopware-5)
 
 #### Do usergroups in Shopware 6 work similar to Shopware 5?
 
