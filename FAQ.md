@@ -1,6 +1,10 @@
 # Frequently Asked Questions
 
-**Do usergroups in Shopware 6 work similar to Shopware 5?**
+## Table Of Contents
+
+* [Do usergroups in Shopware 6 work similar to Shopware 5?](#do-usergroups-in-shopware-6-work-similar-to-shopware-5)
+
+#### Do usergroups in Shopware 6 work similar to Shopware 5?
 
 Yes usergroups work the same in Shopware 6. The `<usergroups>` element is exported and the appropriate `<prices>` are also properly calculated for the relevant usergroup.
 
