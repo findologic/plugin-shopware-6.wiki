@@ -9,7 +9,7 @@ Click on one of the items to scroll to the described section.
 
 Yes, in Shopware 6, "usergroups" are called "Customer Groups".
 
-*[Shopware 6 documentation](https://docs.shopware.com/en/shopware-6-en/settings/customergroups)*
+> *[Shopware 6 documentation](https://docs.shopware.com/en/shopware-6-en/settings/customergroups)*  
 > Via the customer groups you have the possibility to define whether the prices in the shop are displayed net or gross.
 
 The `<usergroups>` element is exported and the appropriate `<prices>` are also properly calculated for the relevant usergroup.
